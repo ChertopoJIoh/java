@@ -8,7 +8,6 @@ public class Cat implements Meowable {
     this.name = name;
   }
 
-  @Override
   public void meow() {
     meow(1);
   }

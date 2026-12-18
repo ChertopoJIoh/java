@@ -1,7 +1,7 @@
 import java.util.Arrays;
 import java.util.stream.Collectors;
 
-public class Polyline implements PolylineSource {
+public class Polyline implements HasPolyline {
 
   private Point[] points;
 
@@ -21,7 +21,7 @@ public class Polyline implements PolylineSource {
 
   @Override
   public Polyline getPolyline() {
-    return this;
+    return new Polyline(getPoints());
   }
 
   public double getLength() {

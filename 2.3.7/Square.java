@@ -1,4 +1,4 @@
-public class Square implements PolylineSource {
+public class Square implements HasPolyline {
 
   private final Point topLeft;
   private int side;

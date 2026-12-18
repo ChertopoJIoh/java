@@ -14,7 +14,7 @@ public class Student {
 
   public Student(String name, IntPredicate gradeRule, int... grades) {
     this.name = name;
-    this.gradeRule = Objects.requireNonNull(gradeRule);
+    this.gradeRule = Objects.requireNonNull(gradeRule, "Правило проверки оценки обязательно");
     for (int grade : grades) {
       put(grade);
     }

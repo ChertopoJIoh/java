@@ -1,16 +1,13 @@
 public class Main {
 
   public static void main(String[] args) {
-    Shooter first = new Shooter("Иван");
-    Shooter second = new Shooter("Пётр");
-    Shooter third = new Shooter("Сергей");
-    second.setWeapon(new Pistol());
-    MachineGun machineGun = new MachineGun(6, 3);
-    machineGun.load(6);
-    third.setWeapon(machineGun);
-
-    for (Shooter shooter : new Shooter[]{first, second, third}) {
-      System.out.println(shooter.getName());
+    Shooter unarmed = new Shooter("Вася");
+    Shooter withPistol = new Shooter("Петя");
+    withPistol.setWeapon(new Pistol(5, 3));
+    Shooter withMachineGun = new Shooter("Коля");
+    withMachineGun.setWeapon(new MachineGun(10, 3));
+    for (Shooter shooter : new Shooter[] {unarmed, withPistol, withMachineGun}) {
+      System.out.println(shooter);
       shooter.shoot();
     }
   }

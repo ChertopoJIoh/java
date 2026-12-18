@@ -1,12 +1,16 @@
 public class Main {
 
-  public static void makeMeow(Meowable... cats) {
-    for (Meowable cat : cats) {
-      cat.meow();
-    }
+  public static void main(String[] args) {
+    Cat barsik = new Cat("Барсик");
+    Cat murka = new Cat("Мурка");
+    Robot robot = new Robot();
+    meowAll(barsik, murka, robot);
+    barsik.meow(3);
   }
 
-  public static void main(String[] args) {
-    makeMeow(new Cat("Барсик"), new Cat("Мурка"), new ToyCat());
+  private static void meowAll(Meowable... meowables) {
+    for (Meowable meowable : meowables) {
+      meowable.meow();
+    }
   }
 }

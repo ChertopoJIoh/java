@@ -19,17 +19,13 @@ public class Polyline implements Measurable {
     return points.clone();
   }
 
+  @Override
   public double getLength() {
     double length = 0;
     for (int i = 1; i < points.length; i++) {
       length += points[i - 1].distanceTo(points[i]);
     }
     return length;
-  }
-
-  @Override
-  public double length() {
-    return getLength();
   }
 
   @Override

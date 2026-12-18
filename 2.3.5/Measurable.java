@@ -1,4 +1,4 @@
 public interface Measurable {
 
-  double length();
+  double getLength();
 }

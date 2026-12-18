@@ -25,9 +25,14 @@ public class Shooter {
 
   public void shoot() {
     if (weapon == null) {
-      System.out.println("не могу участвовать в перестрелке");
-    } else {
-      weapon.shoot();
+      System.out.println(name + ": не могу участвовать в перестрелке");
+      return;
     }
+    weapon.shoot();
+  }
+
+  @Override
+  public String toString() {
+    return "стрелок " + name + (weapon == null ? " без оружия" : " с оружием");
   }
 }

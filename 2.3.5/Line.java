@@ -28,17 +28,13 @@ public class Line implements Measurable {
     this.end = copy(end);
   }
 
-  public int getLength() {
-    return (int) Math.round(start.distanceTo(end));
+  @Override
+  public double getLength() {
+    return start.distanceTo(end);
   }
 
   private static Point copy(Point point) {
     return new Point(point.getX(), point.getY());
-  }
-
-  @Override
-  public double length() {
-    return getLength();
   }
 
   @Override
